@@ -1,4 +1,4 @@
-# pykao Finance Dashboard Project Work Log
+# Pypykao Finance Dashboard Project Work Log
 
 本誌錄記載了本專案從開發初期至今的關鍵里程碑、實作內容及開發心得。
 
@@ -40,7 +40,7 @@
 
 ### 🔹 Phase 4: 邁向維運 (Go-Live)
 *   **實作亮點**:
-    *   協助 pykao 與 kigo 將真實資產清單導入資料庫。
+    *   協助 PY 與 pykao 將真實資產清單導入資料庫。
     *   驗證了多幣別（USD, TWD, JPY）在不同月份結算點的匯率轉換準確性。
 
 ### 🔹 Phase 5: AI 戰情室與架構重構 (Current)
