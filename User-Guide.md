@@ -37,7 +37,7 @@
 ## 3. 投資策略與規劃 (Strategy & Planning)
 本頁面旨在協助您進行深度市場研究與投資紀律管理。
 
-![Strategy Desktop](images/strategy_ultra.png)
+![Strategy Desktop](images/strategy_desktop.png)
 *電腦版：專業三欄式佈局，清單、圖表、筆記一目瞭然。*
 
 - **資產再平衡 (Portfolio Rebalancing)**：
@@ -85,4 +85,8 @@
 - **觸控優化**：所有輸入框、下拉選單與按鈕均經過放大處理，適配大拇指操作熱區。
 
 ---
+---
+> [!NOTE]
+> **開發者筆記**：本專案已實現環境分離。開發環境所產生的任何「測試結算」或「假資料」均不會同步至正式版，請放心使用。
+
 **Happy Financial Planning!**
