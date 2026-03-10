@@ -77,8 +77,13 @@
 本頁面列出所有過往的結算細節，適合在報稅或年度回顧時使用，可以查看特定時間點所有帳戶的餘額快照。
 ![Report](images/report_ultra.png)
 
-## 6. 支出管理與 AA 結算 (Expenses & AA Settlement)
+## 6. 支出管理與 AA 結算 (V2.0)
 本頁面旨在簡化繁瑣的日常記帳與家庭成員對帳。
+
+![Expenses V2.0](images/expenses_v2_final.png)
+
+> [!IMPORTANT]
+> **手動更新提醒**：由於自動化截圖可能受瀏覽器焦點或動畫影響產生邊框，若您發現 Wiki 截圖有誤，請依據 [PR Workflow](https://github.com/lind23132111-coder/PyKigoFinanceDashboard/blob/main/.agents/workflows/pr-workflow.md) 手動擷取最新畫面替換。
 
 - **AI 智慧匯入中心**:
   - **支援多格式**: 點擊「AI 匯入/載具」，可貼上電子載具文字、上傳 PDF 帳單或直接輸入內容。
