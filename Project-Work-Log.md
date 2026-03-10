@@ -85,4 +85,4 @@
 - [ ] 規劃中：自動化投資回測引擎。
 
 ---
-**本誌錄由 Antigravity (AI Architect) 與 PY/Kigo 共同編輯完成。**
+**本誌錄由 Antigravity (AI Architect) 與 PY 共同編輯完成。**
