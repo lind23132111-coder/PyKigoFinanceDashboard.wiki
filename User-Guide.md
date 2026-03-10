@@ -63,8 +63,6 @@
 
 ![Expenses Ultra](images/expenses_ultra.png)
 
-> [!IMPORTANT]
-> **手動更新提醒**：由於自動化截圖可能受瀏覽器焦點或動畫影響產生邊框，若您發現 Wiki 截圖有誤，請依據 [PR Workflow](https://github.com/lind23132111-coder/PyKigoFinanceDashboard/blob/main/.agents/workflows/pr-workflow.md) 手動擷取最新畫面替換。
 
 - **AI 智慧匯入中心**:
   ![AI Input](images/expenses_input_ultra.png)
