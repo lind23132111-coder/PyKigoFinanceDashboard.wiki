@@ -68,6 +68,7 @@
 
 - **AI 智慧匯入中心**:
   ![AI Input](images/expenses_input_ultra.png)
+  ![Smart Input](images/expenses_smartinput_ultra.png)
   - **支援多格式**: 點擊「AI 匯入/載具」，可貼上電子載具文字、上傳 PDF 帳單或直接輸入內容。
   - **智慧去重**: AI 會自動比對「日期、金額、商店」，若偵測到重複會顯示警告。
   ![Duplicate Detection](images/expenses_uncheck_ultra.png)

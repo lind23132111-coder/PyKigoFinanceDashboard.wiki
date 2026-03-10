@@ -24,12 +24,7 @@ _註：本圖為實際 UI 介面展示 (使用模擬數據)。_
 
 ---
 
-### 4. Data Security & CI/CD
-*   **History Sanitization**: Sensitive files (`data.csv`, certain SQL seeds) are purged from Git history using `filter-branch` to prevent accidental exposure via public repositories.
-*   **Secret Management**: Production credentials (Supabase URL/Key) are managed via GitHub Actions Secrets, ensuring they are never hard-coded in the source code or `.env` files tracked by Git.
-*   **Gemini AI Security**: All AI interactions use server-side actions with direct SDK calls, keeping API keys protected on the backend.
-
-### 核心資料表 (Core Tables)
+## 2. 資料模型 (Data Model)
 - **`assets`**: 資產定義表。包含：
   - `title`, `owner`, `asset_type`, `currency`, `ticker_symbol`.
   - `avg_cost`, `dividend_yield` (V1.2 新增：支援雪球預測)。
@@ -95,7 +90,7 @@ _註：本圖為實際 UI 介面展示 (使用模擬數據)。_
 
 ### I. AI 智慧帳務解析與去重 (AI Inbox) (V2.0)
 - **多模態解析**: 透過 Gemini 處理非結構化文字（載具、LINE 訊息）與視覺檔案（PDF 帳單、截圖）。
-- **智慧去重邏輯**: 結合商戶名稱模糊比對、金額與日期區間，防止重複匯入已存在的帳目。
+- **智慧去重邏輯**: 結合商戶名稱模糊比對、金額與日期區寫，防止重複匯入已存在的帳目。
 - **批次處理機制**: 實作 Server-side 批次確認與刪除動作，優化大量核對時的效能。
 
 ### J. AA 淨負債結算演算法 (V2.0)
@@ -105,7 +100,14 @@ _註：本圖為實際 UI 介面展示 (使用模擬數據)。_
 
 ---
 
-## 4. 安全性與擴充性
+## 4. Data Security & CI/CD
+*   **History Sanitization**: Sensitive files (`data.csv`, certain SQL seeds) are purged from Git history using `filter-branch` to prevent accidental exposure via public repositories.
+*   **Secret Management**: Production credentials (Supabase URL/Key) are managed via GitHub Actions Secrets, ensuring they are never hard-coded in the source code or `.env` files tracked by Git.
+*   **Gemini AI Security**: All AI interactions use server-side actions with direct SDK calls, keeping API keys protected on the backend.
+
+---
+
+## 5. 安全性與擴充性
 
 - **RLS (Row Level Security)**：資料庫層級的權限控管。
 - **Wiki Sync SOP**：由於 GitHub Wiki 是獨立倉庫，修改主專案 `wiki/` 後必須執行 `node scripts/sync-wiki.mjs` 來同步至外部 Wiki 頁面。
